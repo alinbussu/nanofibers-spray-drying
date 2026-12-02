@@ -1,0 +1,704 @@
+{
+  "NF-SD-007": {
+    "in_site": true,
+    "in_site_md": true,
+    "in_site_pdf": true,
+    "pdf_file": "pdfs/NF-SD-007.pdf",
+    "pdf_size_mb": 5.89,
+    "source": "Core OA PDF + Full Text",
+    "license": "CC-BY"
+  },
+  "NF-SD-013": {
+    "in_site": true,
+    "in_site_md": true,
+    "in_site_pdf": false,
+    "pdf_file": "",
+    "pdf_size_mb": null,
+    "source": "Europe PMC OA",
+    "license": "cc-by"
+  },
+  "NF-SD-017": {
+    "in_site": true,
+    "in_site_md": false,
+    "in_site_pdf": true,
+    "pdf_file": "pdfs/NF-SD-017.pdf",
+    "pdf_size_mb": 0.26,
+    "source": "Core OA PDF",
+    "license": "Open Access (PMC)"
+  },
+  "NF-SD-031": {
+    "in_site": true,
+    "in_site_md": true,
+    "in_site_pdf": false,
+    "pdf_file": "",
+    "pdf_size_mb": null,
+    "source": "Europe PMC OA",
+    "license": "cc-by"
+  },
+  "NF-SD-039": {
+    "in_site": true,
+    "in_site_md": true,
+    "in_site_pdf": true,
+    "pdf_file": "pdfs/NF-SD-039.pdf",
+    "pdf_size_mb": 1.6,
+    "source": "Core OA PDF + Full Text",
+    "license": "cc-by"
+  },
+  "NF-SD-042": {
+    "in_site": true,
+    "in_site_md": true,
+    "in_site_pdf": false,
+    "pdf_file": "",
+    "pdf_size_mb": null,
+    "source": "Europe PMC OA",
+    "license": "cc-by"
+  },
+  "NF-SD-044": {
+    "in_site": true,
+    "in_site_md": true,
+    "in_site_pdf": true,
+    "pdf_file": "pdfs/NF-SD-044.pdf",
+    "pdf_size_mb": 17.13,
+    "source": "Core OA PDF + Full Text",
+    "license": "CC-BY"
+  },
+  "NF-SD-058": {
+    "in_site": true,
+    "in_site_md": true,
+    "in_site_pdf": true,
+    "pdf_file": "pdfs/NF-SD-058.pdf",
+    "pdf_size_mb": 8.78,
+    "source": "Core OA PDF + Full Text",
+    "license": "cc-by"
+  },
+  "NF-SD-060": {
+    "in_site": true,
+    "in_site_md": true,
+    "in_site_pdf": true,
+    "pdf_file": "pdfs/NF-SD-060.pdf",
+    "pdf_size_mb": 4.82,
+    "source": "Core OA PDF + Full Text",
+    "license": "cc-by"
+  },
+  "NF-SD-066": {
+    "in_site": true,
+    "in_site_md": true,
+    "in_site_pdf": false,
+    "pdf_file": "",
+    "pdf_size_mb": null,
+    "source": "Europe PMC OA",
+    "license": "cc-by"
+  },
+  "NF-SD-072": {
+    "in_site": true,
+    "in_site_md": true,
+    "in_site_pdf": true,
+    "pdf_file": "pdfs/NF-SD-072.pdf",
+    "pdf_size_mb": 3.27,
+    "source": "Core OA PDF + Full Text",
+    "license": "cc-by"
+  },
+  "NF-SD-075": {
+    "in_site": true,
+    "in_site_md": true,
+    "in_site_pdf": false,
+    "pdf_file": "",
+    "pdf_size_mb": null,
+    "source": "Europe PMC OA",
+    "license": "cc-by"
+  },
+  "NF-SD-076": {
+    "in_site": true,
+    "in_site_md": true,
+    "in_site_pdf": false,
+    "pdf_file": "",
+    "pdf_size_mb": null,
+    "source": "Europe PMC OA",
+    "license": "cc-by"
+  },
+  "NF-SD-083": {
+    "in_site": true,
+    "in_site_md": true,
+    "in_site_pdf": true,
+    "pdf_file": "pdfs/NF-SD-083.pdf",
+    "pdf_size_mb": 5.09,
+    "source": "Core OA PDF + Full Text",
+    "license": "cc-by"
+  },
+  "NF-SD-085": {
+    "in_site": true,
+    "in_site_md": true,
+    "in_site_pdf": true,
+    "pdf_file": "pdfs/NF-SD-085.pdf",
+    "pdf_size_mb": 0.14,
+    "source": "Core OA PDF + Full Text",
+    "license": "CC-BY-NC"
+  },
+  "NF-SD-086": {
+    "in_site": true,
+    "in_site_md": true,
+    "in_site_pdf": false,
+    "pdf_file": "",
+    "pdf_size_mb": null,
+    "source": "Europe PMC OA",
+    "license": "cc-by"
+  },
+  "NF-SD-089": {
+    "in_site": true,
+    "in_site_md": true,
+    "in_site_pdf": true,
+    "pdf_file": "pdfs/NF-SD-089.pdf",
+    "pdf_size_mb": 1.6,
+    "source": "Core OA PDF + Full Text",
+    "license": "cc-by"
+  },
+  "NF-SD-100": {
+    "in_site": true,
+    "in_site_md": true,
+    "in_site_pdf": true,
+    "pdf_file": "pdfs/NF-SD-100.pdf",
+    "pdf_size_mb": 8.06,
+    "source": "Core OA PDF + Full Text",
+    "license": "cc-by"
+  },
+  "NF-SD-105": {
+    "in_site": true,
+    "in_site_md": true,
+    "in_site_pdf": false,
+    "pdf_file": "",
+    "pdf_size_mb": null,
+    "source": "Europe PMC OA",
+    "license": "cc-by"
+  },
+  "NF-SD-117": {
+    "in_site": true,
+    "in_site_md": true,
+    "in_site_pdf": false,
+    "pdf_file": "",
+    "pdf_size_mb": null,
+    "source": "Europe PMC OA",
+    "license": "cc-by"
+  },
+  "NF-SD-118": {
+    "in_site": true,
+    "in_site_md": true,
+    "in_site_pdf": false,
+    "pdf_file": "",
+    "pdf_size_mb": null,
+    "source": "Europe PMC OA",
+    "license": "cc-by"
+  },
+  "NF-SD-119": {
+    "in_site": true,
+    "in_site_md": true,
+    "in_site_pdf": true,
+    "pdf_file": "pdfs/NF-SD-119.pdf",
+    "pdf_size_mb": 2.79,
+    "source": "Core OA PDF + Full Text",
+    "license": "CC-BY"
+  },
+  "NF-SD-122": {
+    "in_site": true,
+    "in_site_md": true,
+    "in_site_pdf": false,
+    "pdf_file": "",
+    "pdf_size_mb": null,
+    "source": "Europe PMC OA",
+    "license": "cc-by"
+  },
+  "NF-SD-125": {
+    "in_site": true,
+    "in_site_md": true,
+    "in_site_pdf": true,
+    "pdf_file": "pdfs/NF-SD-125.pdf",
+    "pdf_size_mb": 1.35,
+    "source": "Core OA PDF + Full Text",
+    "license": "CC-BY-NC"
+  },
+  "NF-SD-130": {
+    "in_site": true,
+    "in_site_md": true,
+    "in_site_pdf": true,
+    "pdf_file": "pdfs/NF-SD-130.pdf",
+    "pdf_size_mb": 2.21,
+    "source": "Core OA PDF + Full Text",
+    "license": "cc-by"
+  },
+  "NF-SD-133": {
+    "in_site": true,
+    "in_site_md": true,
+    "in_site_pdf": true,
+    "pdf_file": "pdfs/NF-SD-133.pdf",
+    "pdf_size_mb": 1.27,
+    "source": "Core OA PDF + Full Text",
+    "license": "cc-by"
+  },
+  "NF-SD-142": {
+    "in_site": true,
+    "in_site_md": true,
+    "in_site_pdf": true,
+    "pdf_file": "pdfs/NF-SD-142.pdf",
+    "pdf_size_mb": 12.06,
+    "source": "Core OA PDF + Full Text",
+    "license": "CC-BY"
+  },
+  "NF-SD-143": {
+    "in_site": true,
+    "in_site_md": true,
+    "in_site_pdf": false,
+    "pdf_file": "",
+    "pdf_size_mb": null,
+    "source": "Europe PMC OA",
+    "license": "cc-by-nc-nd"
+  },
+  "NF-SD-148": {
+    "in_site": true,
+    "in_site_md": true,
+    "in_site_pdf": false,
+    "pdf_file": "",
+    "pdf_size_mb": null,
+    "source": "Europe PMC OA",
+    "license": "cc-by"
+  },
+  "NF-SD-184": {
+    "in_site": true,
+    "in_site_md": true,
+    "in_site_pdf": true,
+    "pdf_file": "pdfs/NF-SD-184.pdf",
+    "pdf_size_mb": 5.63,
+    "source": "Core OA PDF + Full Text",
+    "license": "CC-BY-NC-SA"
+  },
+  "NF-SD-185": {
+    "in_site": true,
+    "in_site_md": false,
+    "in_site_pdf": true,
+    "pdf_file": "pdfs/NF-SD-185.pdf",
+    "pdf_size_mb": 2.16,
+    "source": "Core OA PDF",
+    "license": "CC-BY-NC-ND"
+  },
+  "NF-SD-189": {
+    "in_site": true,
+    "in_site_md": true,
+    "in_site_pdf": false,
+    "pdf_file": "",
+    "pdf_size_mb": null,
+    "source": "Europe PMC OA",
+    "license": "cc-by"
+  },
+  "NF-SD-190": {
+    "in_site": true,
+    "in_site_md": true,
+    "in_site_pdf": true,
+    "pdf_file": "pdfs/NF-SD-190.pdf",
+    "pdf_size_mb": 13.2,
+    "source": "Core OA PDF + Full Text",
+    "license": "CC-BY"
+  },
+  "NF-SD-203": {
+    "in_site": true,
+    "in_site_md": true,
+    "in_site_pdf": true,
+    "pdf_file": "pdfs/NF-SD-203.pdf",
+    "pdf_size_mb": 0.22,
+    "source": "Core OA PDF + Full Text",
+    "license": "CC-BY"
+  },
+  "NF-SD-210": {
+    "in_site": true,
+    "in_site_md": true,
+    "in_site_pdf": true,
+    "pdf_file": "pdfs/NF-SD-210.pdf",
+    "pdf_size_mb": 4.23,
+    "source": "Core OA PDF + Full Text",
+    "license": "CC-BY"
+  },
+  "NF-SD-212": {
+    "in_site": true,
+    "in_site_md": false,
+    "in_site_pdf": true,
+    "pdf_file": "pdfs/NF-SD-212.pdf",
+    "pdf_size_mb": 4.08,
+    "source": "Core OA PDF",
+    "license": "CC-BY-NC-ND"
+  },
+  "NF-SD-237": {
+    "in_site": true,
+    "in_site_md": true,
+    "in_site_pdf": true,
+    "pdf_file": "pdfs/NF-SD-237.pdf",
+    "pdf_size_mb": 2.36,
+    "source": "Core OA PDF + Full Text",
+    "license": "CC-BY"
+  },
+  "NF-SD-252": {
+    "in_site": true,
+    "in_site_md": true,
+    "in_site_pdf": false,
+    "pdf_file": "",
+    "pdf_size_mb": null,
+    "source": "Europe PMC OA",
+    "license": "cc-by-nc"
+  },
+  "NF-SD-254": {
+    "in_site": true,
+    "in_site_md": true,
+    "in_site_pdf": false,
+    "pdf_file": "",
+    "pdf_size_mb": null,
+    "source": "Europe PMC OA",
+    "license": "cc-by-nc"
+  },
+  "NF-SD-255": {
+    "in_site": true,
+    "in_site_md": false,
+    "in_site_pdf": true,
+    "pdf_file": "pdfs/NF-SD-255.pdf",
+    "pdf_size_mb": 3.01,
+    "source": "Core OA PDF",
+    "license": "CC-BY-NC-ND"
+  },
+  "NF-SD-256": {
+    "in_site": true,
+    "in_site_md": true,
+    "in_site_pdf": false,
+    "pdf_file": "",
+    "pdf_size_mb": null,
+    "source": "Europe PMC OA",
+    "license": "cc-by"
+  },
+  "NF-SD-257": {
+    "in_site": true,
+    "in_site_md": true,
+    "in_site_pdf": false,
+    "pdf_file": "",
+    "pdf_size_mb": null,
+    "source": "Europe PMC OA",
+    "license": "cc-by"
+  },
+  "NF-SD-258": {
+    "in_site": true,
+    "in_site_md": true,
+    "in_site_pdf": false,
+    "pdf_file": "",
+    "pdf_size_mb": null,
+    "source": "Europe PMC OA",
+    "license": "cc-by"
+  },
+  "NF-SD-259": {
+    "in_site": true,
+    "in_site_md": true,
+    "in_site_pdf": false,
+    "pdf_file": "",
+    "pdf_size_mb": null,
+    "source": "Europe PMC OA",
+    "license": "cc-by"
+  },
+  "NF-SD-262": {
+    "in_site": true,
+    "in_site_md": true,
+    "in_site_pdf": false,
+    "pdf_file": "",
+    "pdf_size_mb": null,
+    "source": "Europe PMC OA",
+    "license": "cc-by"
+  },
+  "NF-SD-263": {
+    "in_site": true,
+    "in_site_md": true,
+    "in_site_pdf": false,
+    "pdf_file": "",
+    "pdf_size_mb": null,
+    "source": "Europe PMC OA",
+    "license": "cc-by"
+  },
+  "NF-SD-267": {
+    "in_site": true,
+    "in_site_md": true,
+    "in_site_pdf": false,
+    "pdf_file": "",
+    "pdf_size_mb": null,
+    "source": "Europe PMC OA",
+    "license": "cc-by"
+  },
+  "NF-SD-270": {
+    "in_site": true,
+    "in_site_md": true,
+    "in_site_pdf": false,
+    "pdf_file": "",
+    "pdf_size_mb": null,
+    "source": "Europe PMC OA",
+    "license": "cc-by"
+  },
+  "NF-SD-272": {
+    "in_site": true,
+    "in_site_md": true,
+    "in_site_pdf": false,
+    "pdf_file": "",
+    "pdf_size_mb": null,
+    "source": "Europe PMC OA",
+    "license": "cc-by"
+  },
+  "NF-SD-273": {
+    "in_site": true,
+    "in_site_md": true,
+    "in_site_pdf": false,
+    "pdf_file": "",
+    "pdf_size_mb": null,
+    "source": "Europe PMC OA",
+    "license": "cc-by-nc-nd"
+  },
+  "NF-SD-274": {
+    "in_site": true,
+    "in_site_md": true,
+    "in_site_pdf": false,
+    "pdf_file": "",
+    "pdf_size_mb": null,
+    "source": "Europe PMC OA",
+    "license": "cc-by"
+  },
+  "NF-SD-275": {
+    "in_site": true,
+    "in_site_md": true,
+    "in_site_pdf": false,
+    "pdf_file": "",
+    "pdf_size_mb": null,
+    "source": "Europe PMC OA",
+    "license": "cc-by-nc-nd"
+  },
+  "NF-SD-276": {
+    "in_site": true,
+    "in_site_md": true,
+    "in_site_pdf": false,
+    "pdf_file": "",
+    "pdf_size_mb": null,
+    "source": "Europe PMC OA",
+    "license": "cc-by"
+  },
+  "NF-SD-278": {
+    "in_site": true,
+    "in_site_md": true,
+    "in_site_pdf": false,
+    "pdf_file": "",
+    "pdf_size_mb": null,
+    "source": "Europe PMC OA",
+    "license": "cc-by"
+  },
+  "NF-SD-280": {
+    "in_site": true,
+    "in_site_md": true,
+    "in_site_pdf": false,
+    "pdf_file": "",
+    "pdf_size_mb": null,
+    "source": "Europe PMC OA",
+    "license": "cc-by"
+  },
+  "NF-SD-285": {
+    "in_site": true,
+    "in_site_md": true,
+    "in_site_pdf": false,
+    "pdf_file": "",
+    "pdf_size_mb": null,
+    "source": "Europe PMC OA",
+    "license": "Open Access (PMC)"
+  },
+  "NF-SD-302": {
+    "in_site": true,
+    "in_site_md": true,
+    "in_site_pdf": false,
+    "pdf_file": "",
+    "pdf_size_mb": null,
+    "source": "Europe PMC OA",
+    "license": "cc-by"
+  },
+  "NF-SD-330": {
+    "in_site": true,
+    "in_site_md": true,
+    "in_site_pdf": false,
+    "pdf_file": "",
+    "pdf_size_mb": null,
+    "source": "Europe PMC OA",
+    "license": "cc-by-nc"
+  },
+  "NF-SD-338": {
+    "in_site": true,
+    "in_site_md": true,
+    "in_site_pdf": false,
+    "pdf_file": "",
+    "pdf_size_mb": null,
+    "source": "Europe PMC OA",
+    "license": "cc-by"
+  },
+  "NF-SD-344": {
+    "in_site": true,
+    "in_site_md": true,
+    "in_site_pdf": true,
+    "pdf_file": "pdfs/NF-SD-344.pdf",
+    "pdf_size_mb": 8.49,
+    "source": "Core OA PDF + Full Text",
+    "license": "CC-BY-NC-SA"
+  },
+  "NF-SD-377": {
+    "in_site": true,
+    "in_site_md": true,
+    "in_site_pdf": false,
+    "pdf_file": "",
+    "pdf_size_mb": null,
+    "source": "Europe PMC OA",
+    "license": "cc-by"
+  },
+  "NF-SD-388": {
+    "in_site": true,
+    "in_site_md": true,
+    "in_site_pdf": false,
+    "pdf_file": "",
+    "pdf_size_mb": null,
+    "source": "Europe PMC OA",
+    "license": "cc-by"
+  },
+  "NF-SD-395": {
+    "in_site": true,
+    "in_site_md": false,
+    "in_site_pdf": true,
+    "pdf_file": "pdfs/NF-SD-395.pdf",
+    "pdf_size_mb": 15.97,
+    "source": "Core OA PDF",
+    "license": "CC-BY-NC-ND"
+  },
+  "NF-SD-415": {
+    "in_site": true,
+    "in_site_md": true,
+    "in_site_pdf": true,
+    "pdf_file": "pdfs/NF-SD-415.pdf",
+    "pdf_size_mb": 7.07,
+    "source": "Core OA PDF + Full Text",
+    "license": "CC-BY"
+  },
+  "NF-SD-425": {
+    "in_site": true,
+    "in_site_md": false,
+    "in_site_pdf": true,
+    "pdf_file": "pdfs/NF-SD-425.pdf",
+    "pdf_size_mb": 4.43,
+    "source": "Core OA PDF",
+    "license": "CC-BY-NC-ND"
+  },
+  "NF-SD-428": {
+    "in_site": true,
+    "in_site_md": true,
+    "in_site_pdf": true,
+    "pdf_file": "pdfs/NF-SD-428.pdf",
+    "pdf_size_mb": 7.52,
+    "source": "Core OA PDF + Full Text",
+    "license": "CC-BY"
+  },
+  "NF-SD-429": {
+    "in_site": true,
+    "in_site_md": true,
+    "in_site_pdf": true,
+    "pdf_file": "pdfs/NF-SD-429.pdf",
+    "pdf_size_mb": 6.34,
+    "source": "Core OA PDF + Full Text",
+    "license": "CC-BY"
+  },
+  "NF-SD-431": {
+    "in_site": true,
+    "in_site_md": false,
+    "in_site_pdf": true,
+    "pdf_file": "pdfs/NF-SD-431.pdf",
+    "pdf_size_mb": 1.87,
+    "source": "Core OA PDF",
+    "license": "CC-BY-NC-ND"
+  },
+  "NF-SD-438": {
+    "in_site": true,
+    "in_site_md": true,
+    "in_site_pdf": true,
+    "pdf_file": "pdfs/NF-SD-438.pdf",
+    "pdf_size_mb": 5.58,
+    "source": "Core OA PDF + Full Text",
+    "license": "CC-BY"
+  },
+  "NF-SD-439": {
+    "in_site": true,
+    "in_site_md": true,
+    "in_site_pdf": true,
+    "pdf_file": "pdfs/NF-SD-439.pdf",
+    "pdf_size_mb": 3.58,
+    "source": "Core OA PDF + Full Text",
+    "license": "cc-by"
+  },
+  "NF-SD-441": {
+    "in_site": true,
+    "in_site_md": false,
+    "in_site_pdf": true,
+    "pdf_file": "pdfs/NF-SD-441.pdf",
+    "pdf_size_mb": 3.19,
+    "source": "Core OA PDF",
+    "license": "CC-BY-NC-ND"
+  },
+  "NF-SD-460": {
+    "in_site": true,
+    "in_site_md": true,
+    "in_site_pdf": false,
+    "pdf_file": "",
+    "pdf_size_mb": null,
+    "source": "Europe PMC OA",
+    "license": "cc-by"
+  },
+  "NF-SD-539": {
+    "in_site": true,
+    "in_site_md": true,
+    "in_site_pdf": false,
+    "pdf_file": "",
+    "pdf_size_mb": null,
+    "source": "Europe PMC OA",
+    "license": "cc-by"
+  },
+  "NF-SD-553": {
+    "in_site": true,
+    "in_site_md": true,
+    "in_site_pdf": false,
+    "pdf_file": "",
+    "pdf_size_mb": null,
+    "source": "Europe PMC OA",
+    "license": "cc-by"
+  },
+  "NF-SD-554": {
+    "in_site": true,
+    "in_site_md": true,
+    "in_site_pdf": false,
+    "pdf_file": "",
+    "pdf_size_mb": null,
+    "source": "Europe PMC OA",
+    "license": "cc-by"
+  },
+  "NF-SD-593": {
+    "in_site": true,
+    "in_site_md": true,
+    "in_site_pdf": false,
+    "pdf_file": "",
+    "pdf_size_mb": null,
+    "source": "Europe PMC OA",
+    "license": "cc-by"
+  },
+  "NF-SD-594": {
+    "in_site": true,
+    "in_site_md": true,
+    "in_site_pdf": false,
+    "pdf_file": "",
+    "pdf_size_mb": null,
+    "source": "Europe PMC OA",
+    "license": "cc-by"
+  },
+  "NF-SD-609": {
+    "in_site": true,
+    "in_site_md": true,
+    "in_site_pdf": false,
+    "pdf_file": "",
+    "pdf_size_mb": null,
+    "source": "Europe PMC OA",
+    "license": "cc-by"
+  }
+}

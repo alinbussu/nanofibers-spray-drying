@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nanofibre, Electrospinning &amp; Spray Drying | Ghid Farmaceutic</title>
+  <style>
+:root {
+  --bg: #f4f7fb; --card: #ffffff; --navy: #0f294a; --royal: #1e40af;
+  --teal: #0d9488; --border: #e2e8f0; --text: #0f172a; --muted: #64748b;
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: var(--bg); color: var(--text); line-height: 1.55; }
+.topnav { position: sticky; top: 0; z-index: 900; background: #091d36; border-bottom: 2px solid var(--teal); padding: 0.58rem 1.35rem; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 0.65rem; }
+.nav-brand { color: #fff; font-weight: 800; font-size: 0.95rem; text-decoration: none; display: flex; align-items: center; gap: 0.45rem; }
+.nav-brand span.tag { background: var(--teal); color: #fff; font-size: 0.7rem; padding: 0.14rem 0.48rem; border-radius: 999px; font-weight: 700; }
+.nav-links { display: flex; flex-wrap: wrap; gap: 0.35rem; align-items: center; }
+.nav-link { color: #cbd5e1; text-decoration: none; font-size: 0.82rem; font-weight: 600; padding: 0.35rem 0.65rem; border-radius: 7px; transition: 0.15s; white-space: nowrap; }
+.nav-link:hover { background: rgba(255,255,255,0.1); color: #fff; }
+.nav-link.active { background: var(--teal); color: #fff; }
+.lang-switch { display: inline-flex; background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.24); border-radius: 999px; padding: 2px; margin-left: 0.25rem; }
+.lang-btn { color: #e2e8f0; text-decoration: none; font-size: 0.74rem; font-weight: 800; padding: 0.2rem 0.55rem; border-radius: 999px; letter-spacing: 0.03em; }
+.lang-btn.active { background: #fff; color: #0f294a; }
+header.hero { background: linear-gradient(135deg, #0f294a 0%, #1e40af 55%, #0d9488 100%); color: #fff; padding: 1.9rem 1.5rem; box-shadow: 0 4px 16px rgba(15,41,74,0.16); }
+header.hero h1 { margin: 0 0 0.4rem 0; font-size: 1.72rem; line-height: 1.25; }
+header.hero p { margin: 0; opacity: 0.93; font-size: 0.95rem; max-width: 940px; }
+.container { max-width: 1440px; margin: 0 auto; padding: 1.35rem; }
+.kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 0.95rem; margin-bottom: 1.3rem; }
+.kpi-card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 0.95rem 1.15rem; box-shadow: 0 1px 4px rgba(15,23,42,0.04); }
+.kpi-val { font-size: 1.75rem; font-weight: 800; color: var(--navy); line-height: 1.15; }
+.kpi-lbl { font-size: 0.76rem; color: var(--muted); margin-top: 0.22rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.03em; }
+.kpi-sub { font-size: 0.75rem; color: var(--muted); margin-top: 0.18rem; }
+.card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 1.25rem 1.4rem; margin-bottom: 1.25rem; box-shadow: 0 1px 4px rgba(15,23,42,0.04); }
+.card h2 { margin: 0 0 0.75rem 0; color: var(--navy); font-size: 1.22rem; border-bottom: 2px solid #e2e8f0; padding-bottom: 0.4rem; }
+.card h3 { margin: 1rem 0 0.5rem 0; color: var(--royal); font-size: 1.02rem; }
+.btn { border: none; border-radius: 8px; padding: 0.5rem 0.9rem; font-size: 0.84rem; font-weight: 700; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; gap: 0.36rem; }
+.btn-teal { background: var(--teal); color: #fff; }
+.btn-navy { background: var(--navy); color: #fff; }
+.btn-royal { background: var(--royal); color: #fff; }
+.btn-outline { background: #fff; color: var(--navy); border: 1px solid #cbd5e1; }
+.table-wrap { background: var(--card); border: 1px solid var(--border); border-radius: 12px; overflow-x: auto; box-shadow: 0 1px 4px rgba(15,23,42,0.04); }
+table { width: 100%; border-collapse: collapse; font-size: 0.86rem; }
+thead th { background: var(--navy); color: #fff; text-align: left; padding: 0.72rem 0.8rem; position: sticky; top: 0; white-space: nowrap; }
+tbody tr { border-bottom: 1px solid var(--border); }
+tbody tr:nth-child(even) { background: #f8fafc; }
+tbody td { padding: 0.68rem 0.8rem; vertical-align: top; }
+.badge { display: inline-block; padding: 0.16rem 0.52rem; border-radius: 999px; font-size: 0.72rem; font-weight: 700; white-space: nowrap; margin: 0.1rem 0.12rem 0 0; }
+.callout { border-radius: 10px; padding: 0.9rem 1.1rem; margin: 0.9rem 0; font-size: 0.88rem; }
+.callout-warn { background: #fffbeb; border-left: 4px solid #d97706; }
+.callout-mint { background: #ecfdf5; border-left: 4px solid #059669; }
+.mini-btn { padding: 0.27rem 0.52rem; border-radius: 6px; font-size: 0.74rem; font-weight: 700; text-decoration: none; text-align: center; white-space: nowrap; display: block; margin-bottom: 0.25rem; }
+.mini-read { background: #059669; color: #fff; }
+.mini-pmc { background: #1d4ed8; color: #fff; }
+.mini-oa { background: var(--teal); color: #fff; }
+.mini-doi { background: #e2e8f0; color: #0f172a; }
+.b-pdf { background: #dc2626; color: #fff; }
+footer.site-footer { margin-top: 2rem; padding: 1.25rem 1.5rem; background: #0f294a; color: #cbd5e1; font-size: 0.82rem; text-align: center; }
+footer.site-footer a { color: #5eead4; text-decoration: none; }
+
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(360px, 1fr)); gap: 1rem; }
+    .dl-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 0.9rem; }
+    .chart-box { text-align: center; margin: 1rem 0; }
+    .chart-box img { max-width: 100%; height: auto; border: 1px solid var(--border); border-radius: 10px; background: #fff; padding: 0.4rem; }
+    .chart-cap { font-size: 0.8rem; color: var(--muted); font-style: italic; margin-top: 0.35rem; }
+    .pill-nav { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0.9rem 0 0 0; }
+    .pill { background: rgba(255,255,255,0.16); color: #fff; border: 1px solid rgba(255,255,255,0.28); padding: 0.38rem 0.78rem; border-radius: 999px; font-size: 0.82rem; font-weight: 700; text-decoration: none; }
+    .pill:hover { background: rgba(255,255,255,0.26); }
+  </style>
+</head>
+<body>
+  <nav class="topnav"><a class="nav-brand" href="index.html">Nanofibers &amp; Spray Drying <span class="tag">Cercetare Farmaceutică</span></a><div class="nav-links"><a class="nav-link active" href="index.html">Prezentare & Ghid</a><a class="nav-link" href="apis.html">Planuri API (14)</a><a class="nav-link" href="matrix.html">Matrice Cercetare (54)</a><a class="nav-link" href="core.html">Nucleu Core (54)</a><a class="nav-link" href="catalog.html">Catalog Complet (620)</a><a class="nav-link" href="papers.html">Cititor Articole (78)</a><a class="nav-link" href="glossary.html">Glosar</a><a class="nav-link" href="index.html#downloads">Descărcări</a><a class="nav-link" href="https://github.com/alinbussu/nanofibers-spray-drying" target="_blank">Repo GitHub</a><div class="lang-switch" title="Language / Limba"><a class="lang-btn" href="../index.html" onclick="return switchLang('en', '../index.html')">EN</a><a class="lang-btn active" href="index.html" onclick="return switchLang('ro', 'index.html')">RO</a></div><script>function switchLang(l,u){try{localStorage.setItem('nsd_lang',l);}catch(e){} window.location.href=u+(window.location.search||'');return false;}</script></div></nav>
+  <header class="hero">
+    <div class="container" style="padding:0;">
+      <h1>Nanofibre, Electrospinning &amp; Spray Drying în Tehnologia Farmaceutică</h1>
+      <p>Sinteză fundamentată pe dovezi privind tehnicile de fabricație, compușii formatori de fibre, substanțele active optime și metodele analitice din <strong>620 studii curate</strong> și <strong>54 studii Core</strong> (54 verificate integral).</p>
+      <div class="pill-nav">
+        <a class="pill" href="#techniques">1. Tehnici &amp; Schemă Logică</a>
+        <a class="pill" href="#compounds">2. Compuși Formatori de Fibre</a>
+        <a class="pill" href="#apis">3. API-uri Optime &amp; 8 Direcții</a>
+        <a class="pill" href="#methods">4. Metode &amp; Analiză</a>
+        <a class="pill" href="apis.html">5. Planuri GLP-1 &amp; 14 API</a>
+        <a class="pill" href="papers.html" style="background:var(--teal); border-color:var(--teal);">Citește 78 Articole în Site &rarr;</a>
+        <a class="pill" href="#downloads">Ghiduri Word (EN &amp; RO) + Date</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="kpi-grid">
+      <div class="kpi-card"><div class="kpi-val">620</div><div class="kpi-lbl">Catalog Farmaceutic Curat</div><div class="kpi-sub">Scopus + OpenAlex + Europe PMC + PubMed</div></div>
+      <div class="kpi-card"><div class="kpi-val" style="color:var(--teal);">54</div><div class="kpi-lbl">Nucleu Strict Core</div><div class="kpi-sub">19 Titlu | 30 Exp | 5 Review</div></div>
+      <div class="kpi-card"><div class="kpi-val" style="color:var(--royal);">54</div><div class="kpi-lbl">Text Integral Verificat</div><div class="kpi-sub">100% din nucleul Core (20 excluse PRISMA)</div></div>
+      <div class="kpi-card"><div class="kpi-val">78</div><div class="kpi-lbl">Articole Citibile în Site</div><div class="kpi-sub">291 Open Access (97 Europe PMC)</div></div>
+    </div>
+
+    <div class="card" id="downloads">
+      <h2>Ghiduri Word (Română &amp; Engleză), Seturi de Date &amp; Cititor Articole</h2>
+      <p style="margin-top:0; color:var(--muted);">Descărcați ghidurile Word restructurate (cu Panou de Navigare activat, text 12 pt, scheme logice și grafice 300 DPI), explorați cele 14 planuri API sau citiți direct în pagină 78 articole Open Access cu text integral.</p>
+      <div class="dl-grid"><div style="background:#f8fafc; border:1px solid #e2e8f0; border-radius:10px; padding:0.9rem 1rem; display:flex; flex-direction:column; justify-content:space-between; gap:0.6rem;"><div><span class="badge" style="background:#dbeafe; color:#1e40af;">DOCX &bull; 1.45 MB</span><div style="font-weight:700; color:var(--navy); margin-top:0.35rem;">Ghid Complet de Cercetare (Ediție Română Word)</div><div style="font-size:0.78rem; color:var(--muted); word-break:break-all;">Ghid_Farmaceutic_Nanofibre_Spray_Drying_RO.docx</div></div><a class="btn btn-teal" href="../downloads/Ghid_Farmaceutic_Nanofibre_Spray_Drying_RO.docx" download>Descarcă DOCX</a></div><div style="background:#f8fafc; border:1px solid #e2e8f0; border-radius:10px; padding:0.9rem 1rem; display:flex; flex-direction:column; justify-content:space-between; gap:0.6rem;"><div><span class="badge" style="background:#dbeafe; color:#1e40af;">DOCX &bull; 1.34 MB</span><div style="font-weight:700; color:var(--navy); margin-top:0.35rem;">Ghid Complet de Cercetare (Ediție Engleză Word)</div><div style="font-size:0.78rem; color:var(--muted); word-break:break-all;">Nanofibers_Spray_Drying_Pharmaceutical_Guide.docx</div></div><a class="btn btn-teal" href="../downloads/Nanofibers_Spray_Drying_Pharmaceutical_Guide.docx" download>Descarcă DOCX</a></div><div style="background:#f8fafc; border:1px solid #e2e8f0; border-radius:10px; padding:0.9rem 1rem; display:flex; flex-direction:column; justify-content:space-between; gap:0.6rem;"><div><span class="badge" style="background:#dbeafe; color:#1e40af;">DOCX &bull; 627 KB</span><div style="font-weight:700; color:var(--navy); margin-top:0.35rem;">Planuri API Candidate GLP-1, Tirzepatidă & Portofoliu Extins (Română Word)</div><div style="font-size:0.78rem; color:var(--muted); word-break:break-all;">Plan_API_Candidate_GLP1_Tirzepatida_Excipienti_Metode_RO.docx</div></div><a class="btn btn-teal" href="../downloads/Plan_API_Candidate_GLP1_Tirzepatida_Excipienti_Metode_RO.docx" download>Descarcă DOCX</a></div><div style="background:#f8fafc; border:1px solid #e2e8f0; border-radius:10px; padding:0.9rem 1rem; display:flex; flex-direction:column; justify-content:space-between; gap:0.6rem;"><div><span class="badge" style="background:#dbeafe; color:#1e40af;">DOCX &bull; 630 KB</span><div style="font-weight:700; color:var(--navy); margin-top:0.35rem;">Planuri API Candidate GLP-1, Tirzepatidă & Portofoliu Extins (Engleză Word)</div><div style="font-size:0.78rem; color:var(--muted); word-break:break-all;">Candidate_APIs_GLP1_Tirzepatide_Formulation_Blueprints_EN.docx</div></div><a class="btn btn-teal" href="../downloads/Candidate_APIs_GLP1_Tirzepatide_Formulation_Blueprints_EN.docx" download>Descarcă DOCX</a></div><div style="background:#f8fafc; border:1px solid #e2e8f0; border-radius:10px; padding:0.9rem 1rem; display:flex; flex-direction:column; justify-content:space-between; gap:0.6rem;"><div><span class="badge" style="background:#dbeafe; color:#1e40af;">XLSX &bull; 267 KB</span><div style="font-weight:700; color:var(--navy); margin-top:0.35rem;">Matrice Metode, Materiale & Lacune (5 Foi Excel)</div><div style="font-size:0.78rem; color:var(--muted); word-break:break-all;">Matrice_Metode_Materiale_Nanofibre_SD.xlsx</div></div><a class="btn btn-navy" href="../downloads/Matrice_Metode_Materiale_Nanofibre_SD.xlsx" download>Descarcă XLSX</a></div><div style="background:#f8fafc; border:1px solid #e2e8f0; border-radius:10px; padding:0.9rem 1rem; display:flex; flex-direction:column; justify-content:space-between; gap:0.6rem;"><div><span class="badge" style="background:#dbeafe; color:#1e40af;">CSV &bull; 342 KB</span><div style="font-weight:700; color:var(--navy); margin-top:0.35rem;">Export CSV Matrice Metode & Materiale</div><div style="font-size:0.78rem; color:var(--muted); word-break:break-all;">Matrice_Metode_Materiale_Nanofibre_SD.csv</div></div><a class="btn btn-outline" href="../downloads/Matrice_Metode_Materiale_Nanofibre_SD.csv" download>Descarcă CSV</a></div><div style="background:#f8fafc; border:1px solid #e2e8f0; border-radius:10px; padding:0.9rem 1rem; display:flex; flex-direction:column; justify-content:space-between; gap:0.6rem;"><div><span class="badge" style="background:#dbeafe; color:#1e40af;">XLSX &bull; 127 KB</span><div style="font-weight:700; color:var(--navy); margin-top:0.35rem;">Selecție Strictă Core (54 Studii Text Integral)</div><div style="font-size:0.78rem; color:var(--muted); word-break:break-all;">Studii_Strict_Nanofibre_Spray_Drying.xlsx</div></div><a class="btn btn-navy" href="../downloads/Studii_Strict_Nanofibre_Spray_Drying.xlsx" download>Descarcă XLSX</a></div><div style="background:#f8fafc; border:1px solid #e2e8f0; border-radius:10px; padding:0.9rem 1rem; display:flex; flex-direction:column; justify-content:space-between; gap:0.6rem;"><div><span class="badge" style="background:#dbeafe; color:#1e40af;">CSV &bull; 140 KB</span><div style="font-weight:700; color:var(--navy); margin-top:0.35rem;">Export CSV Selecție Strictă Core</div><div style="font-size:0.78rem; color:var(--muted); word-break:break-all;">Studii_Strict_Nanofibre_Spray_Drying.csv</div></div><a class="btn btn-outline" href="../downloads/Studii_Strict_Nanofibre_Spray_Drying.csv" download>Descarcă CSV</a></div><div style="background:#f8fafc; border:1px solid #e2e8f0; border-radius:10px; padding:0.9rem 1rem; display:flex; flex-direction:column; justify-content:space-between; gap:0.6rem;"><div><span class="badge" style="background:#dbeafe; color:#1e40af;">XLSX &bull; 512 KB</span><div style="font-weight:700; color:var(--navy); margin-top:0.35rem;">Catalog Farmaceutic Complet (620 Studii)</div><div style="font-size:0.78rem; color:var(--muted); word-break:break-all;">Studii_Nanofibre_Spray_Drying.xlsx</div></div><a class="btn btn-navy" href="../downloads/Studii_Nanofibre_Spray_Drying.xlsx" download>Descarcă XLSX</a></div><div style="background:#f8fafc; border:1px solid #e2e8f0; border-radius:10px; padding:0.9rem 1rem; display:flex; flex-direction:column; justify-content:space-between; gap:0.6rem;"><div><span class="badge" style="background:#dbeafe; color:#1e40af;">CSV &bull; 1.33 MB</span><div style="font-weight:700; color:var(--navy); margin-top:0.35rem;">Export CSV Catalog Farmaceutic Complet</div><div style="font-size:0.78rem; color:var(--muted); word-break:break-all;">Studii_Nanofibre_Spray_Drying.csv</div></div><a class="btn btn-outline" href="../downloads/Studii_Nanofibre_Spray_Drying.csv" download>Descarcă CSV</a></div><div style="background:#f8fafc; border:1px solid #e2e8f0; border-radius:10px; padding:0.9rem 1rem; display:flex; flex-direction:column; justify-content:space-between; gap:0.6rem;"><div><span class="badge" style="background:#dbeafe; color:#1e40af;">XLSX &bull; 42 KB</span><div style="font-weight:700; color:var(--navy); margin-top:0.35rem;">14 Planuri Formulare API: GLP-1, Tirzepatidă & Extins</div><div style="font-size:0.78rem; color:var(--muted); word-break:break-all;">Plan_API_Candidate_Excipienti_Metode.xlsx</div></div><a class="btn btn-navy" href="../downloads/Plan_API_Candidate_Excipienti_Metode.xlsx" download>Descarcă XLSX</a></div><div style="background:#f8fafc; border:1px solid #e2e8f0; border-radius:10px; padding:0.9rem 1rem; display:flex; flex-direction:column; justify-content:space-between; gap:0.6rem;"><div><span class="badge" style="background:#dbeafe; color:#1e40af;">CSV &bull; 67 KB</span><div style="font-weight:700; color:var(--navy); margin-top:0.35rem;">Export CSV 14 Planuri API Candidate</div><div style="font-size:0.78rem; color:var(--muted); word-break:break-all;">Plan_API_Candidate_Excipienti_Metode.csv</div></div><a class="btn btn-outline" href="../downloads/Plan_API_Candidate_Excipienti_Metode.csv" download>Descarcă CSV</a></div></div>
+      <div style="margin-top:1rem; display:flex; gap:0.65rem; flex-wrap:wrap;">
+        <a class="btn btn-teal" href="papers.html">Cititor Articole Integrat (78 Texte Integrale)</a>
+        <a class="btn btn-royal" href="matrix.html">Matrice Interactivă Cercetare (54)</a>
+        <a class="btn btn-navy" href="core.html">Navigator Strict Core (54)</a>
+        <a class="btn btn-outline" href="catalog.html">Catalog Complet (620)</a>
+        <a class="btn btn-outline" href="https://docs.google.com/spreadsheets/d/16WKh7ov03Rc0B0ZtUzdrS3XhSrfxNvZvT_F4n-iCVuQ/edit" target="_blank">Google Sheets Live (4 Tab-uri)</a>
+      </div>
+    </div>
+
+    <div class="card" id="techniques">
+      <h2>1. Tehnici de Fabricație &amp; Schemă Logică Decizională</h2>
+      <p>Ambele tehnologii solidifică o soluție sau suspensie în câteva milisecunde înainte de cristalizare: <strong>electrospinning-ul</strong> întinde la temperatura camerei (20–25 &deg;C) jeturi polimerice încărcate electric în membrane de nanofibre, iar <strong>spray drying-ul</strong> atomizează picături într-un flux de gaz cald (40–220 &deg;C) pentru pulberi curgătoare. Figura 1 sintetizează fluxul complet de decizie.</p>
+      <div class="chart-box">
+        <img src="../assets/fig_methods_flowchart_ro.png" alt="Schemă logică tehnici de fabricație" />
+        <div class="chart-cap">Figura 1. Schemă logică decizională ce leagă preformularea, electrospinning-ul, uscarea prin pulverizare, sistemele hibride, controlul calității și testarea pe animale.</div>
+      </div>
+      <div class="grid-2">
+        <div>
+          <h3>Variante de Electrospinning &amp; Tehnici Electrohidrodinamice</h3>
+          <ul>
+            <li><strong>Monoaxial &amp; din Emulsie:</strong> Scară de laborator (0,1–1 g/h) conservând &gt;88% activitate proteică și pseudovirală (089, 130, 006).</li>
+            <li><strong>Coaxial Nucleu&ndash;Înveliș &amp; Tristrat:</strong> Eliberare prelungită 96 h BMP-2 (241) și 89,8% supraviețuire probiotică (125).</li>
+            <li><strong>Scalare Pilot &amp; Industrială:</strong> Cap rotativ de mare viteză (40.000 rpm, 70–450 g/h; 058/007), curent alternativ fără colector (117 g/h; 323), electrosuflare (036) și Fluidnatek LE-500 GMP.</li>
+            <li><strong>Electrospraying:</strong> Obținerea de microsfere pe același aparat prin reducerea vâscozității (ex. HPC:PVP 9:1, 100).</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Variante de Spray Drying &amp; Arhitecturi Hibride</h3>
+          <ul>
+            <li><strong>Duză Bifluidă, Trifluidă &amp; Nano B-90 HP:</strong> Dispersii amorfe comerciale (072), inhalatoare poroase (344) și sfere submicronice 0,5–1,3 &mu;m pentru peptide (428).</li>
+            <li><strong>Emulsii Pickering &amp; Nanoceluloză:</strong> Încărcări uleioase fără surfactant (89,1% ulei ovăz, 431) și microsfere colonice cu amidon retrogradat/pectină/CNF (083).</li>
+            <li><strong>Spray-Freeze-Drying &amp; Control 4.0:</strong> Atomizare criogenică pentru eliberare reglabilă (401) și monitorizare inteligentă cu senzori (123).</li>
+            <li><strong>Fluxuri Hibride Secvențiale:</strong> Microparticule cu gust mascat în filme orale &lt;30 s (133); fibre electrospun crio-măcinate sau tăiate la uscat pentru inhalatoare (diametru 2,94–5,9 &mu;m, fracție fină 26,5–48,4%; 089, 190).</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" id="compounds">
+      <h2>2. Compuși Utilizați pentru Crearea Fibrelor &amp; Matricilor</h2>
+      <p>Literatura se împarte clar în două paradigme: <strong>(A) Polimeri sintetici și semisintetici</strong> ce formează nanofibre continue in situ prin electrospinning și <strong>(B) Nanofibrile naturale/bacteriene pre-formate</strong> consolidate în microspongi, excipienți de comprimare sau capsule Pickering prin spray drying.</p>
+      <div class="chart-box">
+        <img src="../assets/fig2_fiber_compounds_ro.png" alt="Polimeri formatori de fibre și nanoceluloze" />
+        <div class="chart-cap">Figura 2. Frecvența familiilor de polimeri și nanoceluloze în cele 54 studii Core.</div>
+      </div>
+      <div class="grid-2">
+        <div>
+          <h3>A. Polimeri pentru Electrospinning (Fibre In-Situ)</h3>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Familie Polimerică</th><th>Repere Experimentale Verificate</th></tr></thead>
+              <tbody>
+                <tr><td><strong>PVP / PVPVA64</strong></td><td>40:60 spironolactonă:PVPVA64 în DCM/EtOH (058); 15% w/v PVP K90 în PBS (130); 15% HPC:PVP 6:4 (100)</td></tr>
+                <tr><td><strong>PVA (Alcool Polivinilic)</strong></td><td>8% w/v EG-40P pentru &alpha;-chimotripsină (089); 7% w/w miez <em>L. plantarum</em> (125); 5% BC:PVA în TFA (211)</td></tr>
+                <tr><td><strong>HPMCAS / HPMCP</strong></td><td>1:9–9:1 ibuprofen:HPMCAS/HP55 (184); vemurafenib/HPMCAS-LF clinic (072); ACES (323)</td></tr>
+                <tr><td><strong>HPMC / HPC &amp; PEO</strong></td><td>6,5% HPMC + 0,5% PEO 2M film oral (133); 0,03–4% PEO auxiliar filare în ACES (007)</td></tr>
+                <tr><td><strong>Etilceluloză / CA &amp; Poliesteri</strong></td><td>6% Aquacoat ECD (133); 14% w/w CA barieră (125); 15–20% PLA / 20% miez PCL (241)</td></tr>
+                <tr><td><strong>Eudragit &amp; Ciclodextrine</strong></td><td>Eudragit E + itraconazol (036); 240–270 g/h HP-&beta;-CD / SBE-&beta;-CD în apă (007)</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div>
+          <h3>B. Nanofibrile Pre-Formate, Co-Purtători &amp; Reticulanți</h3>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Nanofibrilă / Aditiv</th><th>Repere Experimentale Verificate</th></tr></thead>
+              <tbody>
+                <tr><td><strong>CNF / TOCNF / NFC</strong></td><td>1% w/v TOCNF (1,5 mmol COOH/g evită colmatarea B-290, 119); 25% CNF în amidon/pectină (083)</td></tr>
+                <tr><td><strong>BNC / BCNF</strong></td><td>0,5% w/v BNC + 91 mg/g Vit. B12 (439); 0,2% BCNF Pickering VE (212); 1:1 5-FU-curcumină (425)</td></tr>
+                <tr><td><strong>CNC / cCNC &amp; Chitină</strong></td><td>0,06 g CNC/g ulei ovăz (431); 8% NCC/lactoză 25:75 (429); 0,5% cCNC+SF (441); 2:1 chitină:lignină (060)</td></tr>
+                <tr><td><strong>Fibrile Amiloide (ANF)</strong></td><td>~1 vol% ANF per 10 nm diametru induce supraparticule încrețite la atomizare (411, 142)</td></tr>
+                <tr><td><strong>Reticulanți &amp; Auxiliari</strong></td><td>1:1 bPEI + acid citric (119), 0,31% acid tanic (431), gelatină DHT (428), tranziție &beta;-sheet cu MeOH (441)</td></tr>
+                <tr><td><strong>Solvenți &amp; Precauții</strong></td><td>Preferăm H<sub>2</sub>O / PBS / Aquacoat; control DCM/CHCl<sub>3</sub>/DMF (ICH Q3C); evitați Surelease în ES (133)</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" id="apis">
+      <h2>3. Substanțe Active Optime &amp; Cele 8 Direcții Strategice</h2>
+      <p>Dovezile converg asupra a șase clase terapeutice unde suprafața specifică uriașă, evaporarea sub-milisecundă, procesarea la rece sau rețeaua fibrilară oferă performanțe imposibile prin granulare clasică:</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Clasă Terapeutică / API</th><th>Adecvare</th><th>Rută Optimă</th><th>Mecanismul Avantajului</th><th>Exemple Validate (ID-uri Core)</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Molecule Mici BCS II / IV Slab Solubile</strong></td><td><span class="badge" style="background:#dcfce7; color:#166534;">IDEAL (ASD)</span></td><td>Electrospinning rotativ/AC sau spray drying bifluid pentru doze mari</td><td>Solidificare instantanee previne cristalizarea; HPMCAS/PVPVA64 menține suprasaturarea</td><td>Itraconazol (010, 036, 007), spironolactonă (058), ibuprofen (184, 085), carvedilol (007), furosemid (100), simvastatină (429)</td></tr>
+            <tr><td><strong>Proteine, Peptide, Enzime, VLP &amp; EV</strong></td><td><span class="badge" style="background:#dcfce7; color:#166534;">IDEAL</span></td><td>Electrospinning la rece (+ crio-măcinare) sau spray drying bifluid blând cu trehaloză</td><td>Evită temperaturi &gt;70 &deg;C și cavitația ultrasonică; păstrează ~88–100% activitatea</td><td>Lizozim (184, 234), &alpha;-chimotripsină (089), VLP RHDV (130), BMP-2 (241), nisină Z (428), &beta;-galactozidază (007)</td></tr>
+            <tr><td><strong>Probiotice Vii &amp; Bacterii Benefice</strong></td><td><span class="badge" style="background:#dbeafe; color:#1e40af;">RIDICAT</span></td><td>Electrospinning tristrat CA/PVA/CA sau spray drying amidon/pectină/CNF</td><td>Bariera protejează celulele de solvenții organici și de temperaturi &gt;55 &deg;C</td><td><em>L. plantarum</em> (125, 211), <em>L. acidophilus</em>, <em>Bifidobacterium</em> (203, 229, 110), <em>E. coli</em> / <em>M. luteus</em> (098)</td></tr>
+            <tr><td><strong>Molecule Colonice &amp; Cu Gust Amar</strong></td><td><span class="badge" style="background:#dbeafe; color:#1e40af;">RIDICAT</span></td><td>Spray drying cu CNF/pectină/BNC sau hibrid microparticule EC în fibre HPMC/PEO</td><td>Gonflarea colonică + barieră CNF limitează cedarea gastrică; EC maschează gustul</td><td>5-ASA (083, 229, 110, 217), 5-FU &amp; hibrid 5-FU-curcumină (425, 450), rupatadină (133), cisteamină (134)</td></tr>
+            <tr><td><strong>Vitamine Labile, Uleiuri &amp; Bioactivi</strong></td><td><span class="badge" style="background:#dbeafe; color:#1e40af;">RIDICAT</span></td><td>Spray drying Pickering cu CNC/BCNF (uleiuri) sau încapsulare EHD vs. SD</td><td>Înveliș Pickering fără surfactant + legături de H ce cresc T<sub>max</sub> (+43 &deg;C la B12)</td><td>Vitamine B12 (438, 439), E (212, 235), B1/B2/C (039, 245), &beta;-caroten (415), curcumină (432), ulei ovăz (431)</td></tr>
+            <tr><td><strong>Anorganice Antimicrobiene &amp; Os</strong></td><td><span class="badge" style="background:#ede9fe; color:#5b21b6;">ȚINTIT</span></td><td>Suporturi coaxiale ES sau purtători SD nano-în-micro cu CNC/chitină</td><td>Dispersie nanometrică fără aglomerare și citotoxicitate scăzută</td><td>Nanozeoliți Ag-Zn (152), Al<sub>2</sub>O<sub>3</sub>/ZnO (395), hidroxiapatită HA1/HA2 (241), Ag + nanolignină (060)</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="chart-box">
+        <img src="../assets/fig1_api_classes_ro.png" alt="Top API-uri și clase Core" />
+        <div class="chart-cap">Figura 3. Distribuția principalelor substanțe active în catalogul de 620 studii (A) și clasele Core după adâncimea dovezilor (B).</div>
+      </div>
+      <div class="callout callout-warn">
+        <strong>Profiluri contraindicate fără adaptare:</strong> Doze orale mari (&gt;200–500 mg) depășesc volumul membranelor ES; duzele ultrasonice înjumătățesc activitatea lizozimului (~46,9% vs. 87,5% bifluid, 184), iar ieșirea &gt;55 &deg;C distruge probioticele (211); amestecurile fără legături de H rețin 5–7% nuclee cristaline (058).
+      </div>
+
+      <h3 style="margin-top:1.2rem;">3.4 Opt Direcții de Cercetare &amp; Strategia GLP-1 / Tirzepatidă</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Direcție de Cercetare</th><th>Referințe vs. Candidate cu Noutate Maximă</th><th>Tehnică &amp; Matrice Recomandată</th><th>Oportunitate Analitică Cheie</th><th>Fezabilitate</th></tr></thead>
+          <tbody>
+            <tr><td><strong>1. ASD Orale BCS II/IV (ES vs. SD)</strong></td><td><em>Referințe:</em> Itraconazol, spironolactonă, simvastatină.<br><strong>Noi:</strong> Atorvastatină Ca, celecoxib, fenofibrat, meloxicam, felodipină, telmisartan.</td><td>ES / electrosuflare echivalentă vs. B-290 bifluid în HPMCAS / PVPVA64 / Eudragit E</td><td>Cartografiere Raman PCA/CLS + dizolvare non-sink + GC ICH Q3C</td><td><span class="badge" style="background:#dcfce7; color:#166534;">Ridicată</span></td></tr>
+            <tr><td><strong>2. Filme Orale cu Mascare de Gust</strong></td><td><em>Referințe:</em> Rupatadină (133), donepezil (085).<br><strong>Noi:</strong> Ondansetron HCl, desloratadină, levocetirizină, propranolol HCl.</td><td>SD apos bifluid (Aquacoat ECD / Eudragit E PO) în nanofibre apoase HPMC/PEO sau HPC/PVP</td><td>Mascare fără solvenți organici (&lt;5% salivă pH 6,8) + rezistență mecanică</td><td><span class="badge" style="background:#dcfce7; color:#166534;">Ridicată</span></td></tr>
+            <tr><td><strong>3. Livrare Colonică IBD &amp; Sinbiotice</strong></td><td><em>Referințe:</em> 5-ASA (083, 106), 5-FU (403, 425).<br><strong>Noi:</strong> Budesonidă, prednisolon, sulfasalazină, azatioprină (&plusmn; <em>L. rhamnosus GG</em>).</td><td>DoE B-290 cu 20–25% CNF + amidon retrogradat/pectină sau BNC + granulare</td><td>Corticosteroizi doză mică (3–9 mg); SGF &lt;10% &rarr; SCF colonic &amp; curgere Carr</td><td><span class="badge" style="background:#dcfce7; color:#166534;">Ridicată</span></td></tr>
+            <tr><td><strong>4. Pulberi Inhalatorii DPI</strong></td><td><em>Referințe:</em> &alpha;-Chimotripsină (089), lizozim (184).<br><strong>Noi:</strong> Tobramicină, ciprofloxacină, colistină, budesonidă, insulină, DNază I, fagi.</td><td>ES apos ambiental + crio-măcinare / tăiere uscată vs. SD bifluid la T<sub>out</sub> scăzut</td><td>Impactor NGI/ACI (MMAD 1–5 &mu;m, FPF &gt;30%) + bioactivitate</td><td><span class="badge" style="background:#fef3c7; color:#92400e;">Medie</span></td></tr>
+            <tr><td><strong>5. Filme Mucoadhezive Bucale</strong></td><td><em>Referințe:</em> Furosemid (100), sumatriptan (085).<br><strong>Noi:</strong> Rizatriptan, zolmitriptan, carvedilol, propranolol, lidocaină, melatonină.</td><td>ES apos (HPC:PVP 6:4, HPMC/chitosan/Carbopol) vs. microsfere mucoadhezive SD</td><td>Debut rapid (2,5–25 mg); permeație ex vivo pe mucoasă porcină în celulă Franz</td><td><span class="badge" style="background:#dcfce7; color:#166534;">Ridicată</span></td></tr>
+            <tr><td><strong>6. Peptide GLP-1, Tirzepatidă &amp; Biologice</strong></td><td><em>Referințe:</em> VLP (130), EV (237), nisină Z (428).<br><strong>Noi:</strong> Semaglutidă, tirzepatidă, liraglutidă, exenatidă, retatrutidă, octreotid.</td><td>Plasturi bucali bistrat ES sau SD bifluid blând calibrate mai întâi pe insulină regulară/Lispro</td><td>Evită digestia gastrică; dicroism circular/ThT + OGTT &amp; PK plasmatic</td><td><span class="badge" style="background:#fef3c7; color:#92400e;">Medie</span></td></tr>
+            <tr><td><strong>7. Bioactivi Lipofili (Pickering SD)</strong></td><td><em>Referințe:</em> Vit E (212), B12 (439), &beta;-caroten (415), ulei ovăz (431).<br><strong>Noi:</strong> Vitamina D3, coenzima Q10, resveratrol, quercetină, omega-3, CBD.</td><td>Spray drying Pickering fără surfactant cu CNC (0,4–0,8%) + MC/acid tanic sau BCNF</td><td>Încărcare 40–85% fără Tween/Span; stabilitate la oxidare TBARS &amp; redispersie</td><td><span class="badge" style="background:#dcfce7; color:#166534;">Ridicată</span></td></tr>
+            <tr><td><strong>8. Pansamente &amp; Regenerare Osoasă</strong></td><td><em>Referințe:</em> Tetraciclină (119), nisină Z (428), Ag-Zn (152), BMP-2 (241).<br><strong>Noi:</strong> Mupirocin, levofloxacină, doxiciclină, vancomicină, metronidazol.</td><td>Microspongi 1% TOCNF reticulatați, ES coaxial PCL/PLA&ndash;gelatină sau MP pe fibre ES</td><td>Cedare bifazică, eradicare biofilm MRSA/EUCAST &amp; citotoxicitate MTT</td><td><span class="badge" style="background:#dbeafe; color:#1e40af;">Ridicată&ndash;Med</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout callout-mint" style="margin-top:0.85rem;">
+        <strong>Rețete Gata de Laborator:</strong> Deschideți toate cele 14 planuri detaliate (electrospinning, spray drying, tampon pH, calibrare pe insulină regulară/Lispro și protocoale <em>in vivo</em>):<br>
+        <a class="btn btn-teal" href="apis.html" style="margin-top:0.55rem;">Explorează Planurile GLP-1, Tirzepatidă &amp; 14 API &rarr;</a>
+      </div>
+    </div>
+
+    <div class="card" id="methods">
+      <h2>4. Metode Experimentale, Optimizare &amp; Caracterizare Analitică</h2>
+      <p>Caracterizare fizico-chimică multi-modală și ferestre de operare validate în cele 54 studii Core verificate pe text integral:</p>
+      <div class="chart-box">
+        <img src="../assets/fig3_methods_playbook_ro.png" alt="Metode de caracterizare și performanță" />
+        <div class="chart-cap">Figura 4. Tehnici de caracterizare fizico-chimică (A) și teste de performanță farmaceutică/biologică (B) în cele 54 studii Core.</div>
+      </div>
+      <div class="callout callout-mint">
+        <strong>Regulă Analitică (ASD):</strong> Nu vă bazați exclusiv pe DSC și XRPD, care au ratat 5–7% nuclee cristaline în spironolactonă/PVPVA64 atomizată (NF-SD-058) și agregarea ibuprofenului în fibre (NF-SD-184). Asociați întotdeauna cu <strong>cartografiere confocală Raman PCA/CLS</strong>, arie specifică BET, dizolvare non-sink și gaz-cromatografie ICH Q3C.
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Etapă Metodologică</th><th>Protocoale Validate &amp; Repere Cantitative</th><th>Studii Core</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Pregătirea Soluțiilor</strong></td><td>Reologie G''/G' &amp; conductivitate; omogenizare Ultra-Turrax + 300 bar (253,9 nm O/W); retrogradare amidon 16 zile; 1% TOCNF (1,5 mmol/g)</td><td>100, 323, 429, 431, 083, 119</td></tr>
+            <tr><td><strong>Parametri Electrospinning</strong></td><td>10–40 kV DC (sau ACES), 0,1–1,3 mL/h ac unic (300–1.200 mL/h rotativ/C-ACES), 10–25 cm distanță, 20–25 &deg;C &rarr; fibre 90–1.270 nm</td><td>058, 089, 100, 125, 130, 133, 241, 007</td></tr>
+            <tr><td><strong>Parametri Spray Drying &amp; DoE</strong></td><td>B-290 / B-191 / B-90 HP: intrare 85–210 &deg;C (25 &deg;C rotativ DCM/EtOH), ieșire 70–120 &deg;C; planuri DoE 18–46 rulări (R<sup>2</sup>=0,71–0,80); randament 82%, EE 88–95%</td><td>058, 083, 119, 133, 184, 212, 428, 429, 431, 439, 441</td></tr>
+            <tr><td><strong>Finisare Post-Procesare</strong></td><td>Crio-măcinare / tăiere la uscat pentru inhalare; reticulare DHT (140 &deg;C/48 h, 53,2%); inducție &lt;1 s cu metanol Silk II; uscare în vid &amp; compactare</td><td>089, 190, 428, 441, 072</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+  <footer class="site-footer"><div>Data &amp; License Attributions: <a href="https://europepmc.org/" target="_blank">Europe PMC</a> &bull; <a href="https://help.openalex.org/" target="_blank">OpenAlex</a> &bull; <a href="https://arxiv.org/help/api/tou" target="_blank">arXiv</a> &bull; <a href="https://dev.elsevier.com/" target="_blank">Elsevier Scopus API</a> &bull; <a href="https://pubmed.ncbi.nlm.nih.gov/" target="_blank">NCBI PubMed</a> &bull; <a href="https://unpaywall.org/" target="_blank">Unpaywall</a></div><div style="margin-top:0.35rem;"><a href="https://github.com/alinbussu/nanofibers-spray-drying" target="_blank">Repository Public Website</a> &bull; <a href="https://docs.google.com/spreadsheets/d/16WKh7ov03Rc0B0ZtUzdrS3XhSrfxNvZvT_F4n-iCVuQ/edit" target="_blank">Google Sheets Live (4 Tab-uri)</a></div></footer>
+</body>
+</html>
